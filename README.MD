@@ -5,6 +5,10 @@
 [![wakatime](https://wakatime.com/badge/user/94f8e465-a61f-47b9-a978-b968e89d900c/project/c6818ba9-2a84-4915-b3b0-3efb385cd2fe.svg)](https://wakatime.com/badge/user/94f8e465-a61f-47b9-a978-b968e89d900c/project/c6818ba9-2a84-4915-b3b0-3efb385cd2fe)
 
 
+## About
+
+**ClinDet** is an extensible, Snakemake-based framework for cancer genomic analysis. It integrates WES, WGS, and RNA-seq workflows for multi-caller variant detection, molecular characterization, and clinically oriented reporting.
+
 ## Introduction
 **ClinDet** (**Clin**ical variants **Det**ector)  is a Snakemake pipeline for comprehensive analysis of cancer genomes and transcriptomes, integrating multiple state-of-the-art tools to generate consensus results. The pipeline supports a wide range of experimental setups, including:
 
